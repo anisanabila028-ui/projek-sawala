@@ -1,0 +1,219 @@
+/* RESET & BASE STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #FBF4F4; /* Warna background krem muda keseluruhan */
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #FBF4F4;
+}
+
+.logo {
+    color: #B83B5E; /* Warna pink gelap khas logo */
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.search-container {
+    position: relative;
+    width: 300px;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 10px 40px 10px 20px;
+    border: 3px solid #B83B5E;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #B83B5E;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+.hero-section {
+    background-color: #D14167; /* Warna background pink-magenta tua */
+    padding: 20px 8% 60px 8%;
+    color: white;
+}
+
+.hero-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.order-btn-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.btn-order {
+    background-color: #B83B5E;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-order:hover {
+    background-color: #942b4a;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.hero-img-wrapper img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+.hero-text h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 300;
+}
+
+/* MENU SECTION */
+.menu-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.menu-title {
+    color: #B83B5E;
+    font-size: 36px;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+}
+
+.menu-grid {
+    display: flex;
+    justify-content: center; 
+    flex-wrap: nowrap; /* Trik Utama: Mengubah 'wrap' menjadi 'nowrap' agar kartu DIPAKSA sejajar ke samping */
+    gap: 15px; 
+    width: 100%;
+    max-width: 1100px; /* Menyesuaikan batas maksimal */
+    margin: 0 auto;
+    overflow-x: auto; /         /* Posisi kontainer di tengah */
+}
+
+
+/* CARD MENU */
+.menu-card {
+    background-color: white;
+    width: 210px; /* Diperkecil lagi sedikit agar pas */
+    flex-shrink: 0; /* Mencegah kartu menjadi gepeng/menyusut */
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 160px;
+    border-radius: 15px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.menu-card h3 {
+    font-size: 14px;
+    color: #000;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.menu-card p {
+    font-size: 11px;
+    color: #666;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    flex-grow: 1; /* Supaya tinggi teks menyesuaikan dan footer sejajar */
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.stars {
+    color: #FFD700; /* Warna emas untuk bintang */
+    font-size: 14px;
+}
+
+.cart-btn {
+    background-color: #D14167;
+    color: white;
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.cart-btn:hover {
+    transform: scale(1.1);
+}
+
+/* RESPONSIVE MEDIA QUERIES */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .order-btn-container {
+        justify-content: center;
+    }
+}

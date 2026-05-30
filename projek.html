@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alveora Cake</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Alveora Cake</div>
+        <div class="search-container">
+            <input type="text" id="seacrh-input" placeholder="Search" onkeyup="cariMenu">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="order-btn-container">
+                <div class="order-btn-container">
+    <a href="https://wa.me/6281953314217?text=Halo%20Alveora%20Cake,%20saya%20ingin%20melakukan%20pemesanan%20kue." target="_blank">
+        <button class="btn-order">Order Now</button>
+    </a>
+</div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-img-wrapper">
+                    <img src="assets/Chocolate Strawberry Naked Cake.jpg" alt="Chocolate Strawberry Naked Cake">
+                </div>
+                <div class="hero-text">
+                    <h2>Chocolate Strawberry Naked Cake</h2>
+                    <p>Kue ini menonjolkan kesan mewah, intens, sekaligus segar dengan perpaduan rasa cokelat yang pekat dan buah stroberi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="menu-section">
+        <h1 class="menu-title">MENU</h1>
+        
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="assets/Red Velvet Cheesecake.jpg" alt="Red Velvet Cheesecake">
+                <h3>Red Velvet Cheesecake</h3>
+                <p>Kombinasi ini menghasilkan perpaduan tekstur yang lembut sekaligus kaya rasa antara manis, gurihnya keju, dan segarnya buah.</p>
+                <div class="card-footer">
+                    <div class="stars">★★★★★</div>
+                    <button class="cart-btn" onclick="tambahKeKeranjang('Red Velvet Cheesecake')"><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="assets/Fruit Cream Cake.jpg" alt="Fruit Cream Cake">
+                <h3>Fruit Cream Cake</h3>
+                <p>Kue ini terkenal dengan tampilannya yang cantik, bersih, dan rasanya yang ringan serta menyegarkan.</p>
+                <div class="card-footer">
+                    <div class="stars">★★★★★</div>
+                    <button class="cart-btn" onclick="tambahKeKeranjang('Fruit Cream Cake')">
+                        <i class="fa-solid fa-cart-shopping"></i></button> 
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="assets/Blueberry Cheesecake.jpg" alt="Blueberry Cheesecake">
+                <h3>Blueberry Cheesecake</h3>
+                <p>Hidangan penutup klasik ini menyajikan perpaduan rasa yang kaya dan kontras yang memikat mata maupun lidah.</p>
+                <div class="card-footer">
+                    <div class="stars">★★★★★</div>
+                    <button class="cart-btn" onclick="tambahKeKeranjang('Blueberry Cheesecake')">
+                    <i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="assets/Waffle dengan Buah Beri dan Whipped Cream.jpg" alt="Waffle dengan Buah Beri">
+                <h3>Waffle dengan Buah Beri dan Whipped Cream</h3>
+                <p>Kombinasi tekstur yang renyah dan rasa yang segar dari buah-buahan pilihan.</p>
+                <div class="card-footer">
+                    <div class="stars">★★★★★</div>
+                    <button class="cart-btn" onclick="tambahKeKeranjang('Waffle dengan Buah Beri dan Whipped Cream')">
+                        <i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+      function tambahKeKeranjang(namaProduk) {
+        alert(namaProduk + " telah ditambahkan ke keranjang!");
+      }
+    </script>
+  </body>
+</html>
